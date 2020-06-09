@@ -33,4 +33,7 @@ To run the Gryphon GUI:
     cd gits_mp/gryphon/python
     ./mp.py
 
-
+# Resources
+* MP home page: https://wiki.nps.edu/display/MP/Monterey+Phoenix+Home
+* MP Language manual v4: https://wiki.nps.edu/download/attachments/604667916/MP2-syntax-v4.pdf?api=v2
+* Firebird web-based GUI: https://firebird.nps.edu/
